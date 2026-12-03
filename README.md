@@ -1,2 +1,2 @@
 # BphoComputationalChallenge-Prarthana-Sudeesh-RaysandOptics
-This is the Bpho Computational challenge that I have made for the topic of Rays and Optics consisting of tasks from Task1 to Task12
+I have achieved a Silver for the Bpho Computational Challenge which  I have made for the topic of Rays and Optics consisting of tasks from Task1 to Task12
